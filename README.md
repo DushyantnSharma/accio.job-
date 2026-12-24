@@ -21,20 +21,6 @@ Data cleaning, MySQL analysis and a dashboard to evaluate a night delivery servi
 └── README.md
 ```
 
-## How to run
-
-You need Python 3 with pandas, and MySQL 8.0 with `local_infile` enabled.
-
-```bash
-pip install pandas
-python clean.py data cleaned
-cp data/orders.csv cleaned/
-cd cleaned
-mysql --local-infile=1 -u <user> -p -t < ../all_12_questions.sql
-```
-
-The script creates and uses a database named `qc`, and replaces its own tables on each run. The queries were tested on MariaDB.
-
 ## Data cleaning
 
 - Standardised whitespace and city names (for example `BLR` and `Bombay`).
